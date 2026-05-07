@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,20 C150,20 180,50 180,100 C180,150 150,180 100,180 C50,180 20,150 20,100 C20,50 50,20 100,20 Z"/>
+    
+    <!-- Payra text -->
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M60,90 L60,110 L70,110 L70,90 Z"/>
+    
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M80,85 L80,115 L90,115 L90,105 L100,105 L100,115 L110,115 L110,85 L100,85 L100,95 L90,95 L90,85 Z"/>
+    
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M120,85 L120,115 L140,115 L140,105 L130,105 L130,95 L140,95 L140,85 Z"/>
+    
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M145,85 L145,115 L155,115 L155,85 Z"/>
+    
+    <!-- Wallet icon -->
+    <path
+        android:fillColor="#73F0DA"
+        android:pathData="M50,120 L150,120 L150,140 L50,140 Z"/>
+    
+    <path
+        android:fillColor="#73F0DA"
+        android:pathData="M70,125 L80,125 L80,135 L70,135 Z"/>
+    
+    <path
+        android:fillColor="#73F0DA"
+        android:pathData="M120,125 L130,125 L130,135 L120,135 Z"/>
+</vector>

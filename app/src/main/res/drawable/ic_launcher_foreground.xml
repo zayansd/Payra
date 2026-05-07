@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Payra logo simplified for launcher icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 C75,20 88,33 88,54 C88,75 75,88 54,88 C33,88 20,75 20,54 C20,33 33,20 54,20 Z"/>
+    
+    <!-- P letter -->
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M35,45 L35,65 L42,65 L42,55 L48,55 L48,65 L55,65 L55,45 L48,45 L48,52 L42,52 L42,45 Z"/>
+    
+    <!-- Wallet icon -->
+    <path
+        android:fillColor="#73F0DA"
+        android:pathData="M30,70 L78,70 L78,80 L30,80 Z"/>
+    
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M62,45 L62,65 L69,65 L69,45 Z"/>
+    
+    <path
+        android:fillColor="#232C9E"
+        android:pathData="M72,45 L72,65 L79,65 L79,45 Z"/>
+</vector>
